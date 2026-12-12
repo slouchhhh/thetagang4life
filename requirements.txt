@@ -1,0 +1,10 @@
+numpy
+pandas
+yfinance
+vaderSentiment
+streamlit>=1.50
+altair
+python-dotenv
+requests
+schwab-py<2.0
+pytest
